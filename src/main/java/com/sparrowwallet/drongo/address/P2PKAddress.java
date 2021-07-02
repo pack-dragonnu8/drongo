@@ -6,7 +6,7 @@ import com.sparrowwallet.drongo.protocol.Script;
 import com.sparrowwallet.drongo.protocol.ScriptType;
 
 public class P2PKAddress extends Address {
-    private byte[] pubKey;
+    private final byte[] pubKey;
 
     public P2PKAddress(byte[] pubKey) {
         super(Utils.sha256hash160(pubKey));
